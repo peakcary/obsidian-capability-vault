@@ -17,3 +17,7 @@
 - Do not create a Codex Skill from a note alone. Use the reviewed skill-candidate process and validate the generated skill package.
 - Preserve source URLs, access dates, quotations, uncertainty, and verification status.
 - Do not delete source notes, generated artifacts, capability history, or model caches without explicit user approval.
+
+## Project information maintenance
+
+- When the user requests project registration, progress updates, Git project analysis records, or NAS deployment information maintenance, first read `workflows/项目登记与增量维护规则.md` and `projects/项目管理总览.md`. Update linked project, repository, and deployment records using evidence; distinguish historical notes, user reports, and live verification. This does not authorize deployments, Git pushes, or background synchronization.

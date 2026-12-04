@@ -294,3 +294,8 @@ ARM64 Docker 与 NAS 各 33 项单元测试通过，覆盖直接/递归目录、
 部署前备份 `config/before-photo-moves-20261115-221147/`，保留旧应用目录并经暂存目录测试后切换。待激活镜像、Compose 与校验文件同步更新；原生运行方式不变。使用、接口、回退限制与维护方法见 [照片移动说明](/Users/ompeak/work/peak/media-hub/docs/photo-moves.md)。
 
 交付补充：原生服务已部署并通过上述线上验收。最后同步维护文档及最终 Docker 归档时 SSH 再次自动关闭；仓库与 Obsidian 已更新，NAS 的最终文档副本和待激活归档尚未完成同步。正式激活 Docker 前必须先重新上传当前 `.local/media-hub-basic.tar` 与校验文件并验证，不应直接使用 NAS 留存的较早归档覆盖本次已运行代码。
+
+
+## 2026-11-29 运行恢复
+
+本次核实原 nohup 应用及专用 frpc 已停止，恢复兼容原生版本并交由 peak 用户 systemd 管理，linger=yes。内外网、44 项测试、合成移动/回收恢复、正常及异常进程重启通过；关闭 SSH 后 PID 保持。新增一致性配置/数据库备份及隔离合成恢复演练，已下载一份至 Mac `.local/recovery-backups/` 并校验。真实媒体和整理记录未改，其他五个 frpc 及 music/math 登录入口保留。Docker 未激活，整机重启、原图独立备份及长期运行未验收。完整事实与命令见 [仓库运行台账](/Users/ompeak/work/peak/media-hub/docs/2026-11-29-runtime-recovery.md)。
