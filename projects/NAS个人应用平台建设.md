@@ -72,3 +72,11 @@ tags: [project, NAS, deployment]
 ## HolyArrs 候选评估（2026-11-18）
 
 已整理 [[knowledge/HolyArrs项目架构与绿联NAS部署价值评估]]。硬件与架构匹配，有持续追剧、找片和自动入库需求时再试点；尚未决定或执行部署。来源与边界见 [[runs/2026-11-18-HolyArrs部署评估知识整理]]。
+
+## 分应用部署登记
+
+- [[projects/部署索引]]：各应用入口、目录、运行状态与验收边界。
+
+## 2026-11-26 拾词上线
+
+[[projects/word-atlas|拾词]] 已部署为独立 NAS 静态容器并接入 https://words.ompeak.com 。独立映射 19880，云静态缓存与压缩已验收；产品任务见主档案，运维验收见 [[projects/deployments/拾词-NAS]]，不在本页重复待办。
