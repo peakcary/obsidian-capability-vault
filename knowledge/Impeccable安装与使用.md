@@ -66,3 +66,9 @@ Impeccable 是面向 AI 编程工具的前端设计辅助工具，提供设计�
 - 本轮未执行安装、完整构建或检测，不将帮助命令等同于安装成功。
 
 来源：本地 README.md、package.json、ENGINE_VERSION、cli/bin/cli.js 及 PATH/架构检查（2026-12-04）。
+
+## 全局安装验证（2026-12-04）
+
+- 已按 README 手动复制方式，将仓库已发布 Codex skill 4.13.1 安装到 `~/.agents/skills/impeccable`，供其他项目发现；重启 Codex 会话后生效。
+- GitHub 下载失败，改从 npm 平台包取得 0.1.35 引擎，SHA-256 与仓库 engine-checksums.txt 完全一致，安装到 `~/.impeccable/bin/0.1.35/impeccable`。
+- 全局 skill launcher 的 `--version` 与 CLI 的 `detect --list-rules` 均成功。未安装自动检测 hook；普通前端任务按需加载 skill，无需每次手动输入命令。
